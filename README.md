@@ -24,4 +24,4 @@ Single-page editorial fashion portfolio (2025–2026). The layout uses a typogra
 ## Publishing
 GitHub Pages main / root. https://l3lannn.github.io/ . No public version labels or duplicate historical directories. Update README with every change; Git history retains previous states.
 
-- All gallery image captions are removed; images retain accessible alt text, natural proportions, and default vertical center alignment.
+- All gallery image captions (including FIG. numbers) are removed from project HTML and disabled globally in CSS. Images retain accessible alt text, natural proportions, and default vertical center alignment. Text embedded inside source images is unchanged.
