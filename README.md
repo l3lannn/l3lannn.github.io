@@ -1,17 +1,19 @@
-# An Jihye — Portfolio
+# An Jihye — Selected Works
 
-Single-page fashion portfolio inspired by the supplied 2025–2026 PDF. Current draft uses temporary SVG artwork and provisional semester groups pending final content.
+Single-page editorial fashion portfolio (2025–2026). The layout uses a typographic masthead, large Pretendard Black headings (900), regular Pretendard text (400), a linked index, category filtering and project galleries. Reference: 1 Granary editorial structure; exact article view was blocked by bot verification.
 
 ## Structure
-- index.html — landing and integrated archive
+- index.html — masthead, index, archive and about
 - css/style.css — shared responsive design
-- js/main.js — project fragment loader
-- projects/index.json — project order
-- projects/25-1/, 25-2/, 26-1/, 26-2/ — independent latest-content folders
+- js/main.js — project loader, filters and image fallback
+- projects/index.json — display order
+- projects/26-1, 26-2, 25-2 — semester-specific content
+- projects/technical, branding — undated work, separated without guessing semester
+- projects/25-1 — reserved, not displayed until content is supplied
+- assets/portfolio/page-03.webp through page-21.webp — original PDF page exports, required for galleries (not yet uploaded at the time of this update)
 
-## Current implementation
-Monochrome editorial cover, image strip, navigation, responsive layout, reduced-motion support and modular project placeholders. Actual photographs and final titles are pending.
+## Current content
+11 projects in original PDF index order. Dates are only shown where supplied; descriptions are short editorial summaries of the source. Tech Pack spelling standardized. No contact details from PDF published. Original image page layouts preserved when assets are added.
 
 ## Publishing
-GitHub Pages: main branch, root directory. https://l3lannn.github.io/
-Update README with each change; retain only latest files in each project folder. Git history preserves prior states without visible version labels.
+GitHub Pages main / root. https://l3lannn.github.io/ . No public version labels or duplicate historical directories. Update README with every change; Git history retains previous states.
