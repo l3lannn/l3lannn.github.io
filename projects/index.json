@@ -1,14 +1,22 @@
 [
   {
-    "path": "projects/25-1/content.html"
-  },
-  {
-    "path": "projects/25-2/content.html"
-  },
-  {
+    "group": "26-1",
     "path": "projects/26-1/content.html"
   },
   {
+    "group": "26-2",
     "path": "projects/26-2/content.html"
+  },
+  {
+    "group": "25-2",
+    "path": "projects/25-2/content.html"
+  },
+  {
+    "group": "technical",
+    "path": "projects/technical/content.html"
+  },
+  {
+    "group": "branding",
+    "path": "projects/branding/content.html"
   }
 ]
