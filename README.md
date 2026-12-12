@@ -10,10 +10,16 @@ Single-page editorial fashion portfolio (2025–2026). The layout uses a typogra
 - projects/26-1, 26-2, 25-2 — semester-specific content
 - projects/technical, branding — undated work, separated without guessing semester
 - projects/25-1 — reserved, not displayed until content is supplied
-- assets/portfolio/page-03.webp through page-21.webp — original PDF page exports, required for galleries (not yet uploaded at the time of this update)
+- assets/portfolio/page-03.webp through page-21.webp — original PDF page exports; all 19 files confirmed present
 
 ## Current content
-11 projects in original PDF index order. Dates are only shown where supplied; descriptions are short editorial summaries of the source. Tech Pack spelling standardized. No contact details from PDF published. Original image page layouts preserved when assets are added.
+11 projects in original PDF index order. Dates are only shown where supplied; descriptions are short editorial summaries of the source. Tech Pack spelling standardized. No contact details from PDF published. Original PDF page layouts are preserved. Gallery images now use their intrinsic aspect ratios with responsive width, automatic height, and transparent, borderless containers.
+
+## Gallery layout rules
+- Default: no forced square frame, background fill, cropping, or stretching. Images scale to available width while preserving their original proportions.
+- Parallel images align vertically at the center by default; mobile galleries retain the single-column layout.
+- Local overrides: add `align-top` or `align-bottom` to a gallery or figure, `full-width` to a figure for a full row, or `original-size` to a figure to avoid enlarging its image past its intrinsic width. Project-specific exceptions belong in the corresponding project fragment, not the global default.
+- The existing first-image feature layout is retained.
 
 ## Publishing
 GitHub Pages main / root. https://l3lannn.github.io/ . No public version labels or duplicate historical directories. Update README with every change; Git history retains previous states.
