@@ -32,3 +32,5 @@ GitHub Pages main / root. https://l3lannn.github.io/ . No public version labels 
 - Preserved caption-free responsive galleries; visually aligned parallel images at their vertical center.
 
 - Added the final 12-frame AI-assisted 26FW collection concept lookbook immediately after the teaser, followed by the Korean collection intent. The original physical garment development/photography gallery remains separate and unmodified. The new WebP retains the source 1272 × 1236 aspect ratio and has no per-image captions.
+
+- Added the AI-assisted Cyberpunk Comfort concept artwork ahead of the original garment work and a concise Korean concept summary; original proportions and caption-free gallery preserved.
