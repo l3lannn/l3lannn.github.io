@@ -4,3 +4,6 @@
 
 /* Project teaser and local runway feature; preserve intrinsic aspect ratios. */
 .project-teaser{width:100%;max-width:950px;margin:0 auto 24px;display:flex;justify-content:center}.project-teaser video{display:block;width:100%;max-width:640px;height:auto;aspect-ratio:4/3;object-fit:contain;background:#000;border:0}.gallery figure.feature-image{max-width:950px;justify-self:center}
+
+/* 26FW: collection concept and 12-frame editorial, independent of the actual garment gallery. */
+.collection-editorial{margin:0 auto 0;max-width:950px}.collection-concept{max-width:950px;margin:clamp(28px,4vw,48px) auto clamp(40px,6vw,72px);word-break:keep-all;overflow-wrap:anywhere}.collection-concept h3{font-size:clamp(22px,3.2vw,36px);font-weight:900;letter-spacing:-.045em;line-height:1.15;margin:0 0 20px}.collection-concept p{max-width:70ch;font-size:clamp(15px,1.45vw,19px);line-height:1.8;margin:0 0 14px}.collection-concept p.collection-note{font-size:13px;color:#62625f;margin-top:24px;line-height:1.6}

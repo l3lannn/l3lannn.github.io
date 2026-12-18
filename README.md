@@ -30,3 +30,5 @@ GitHub Pages main / root. https://l3lannn.github.io/ . No public version labels 
 - Added the new Flood runway montage (revised PDF p.10), 26FW lookbook (p.13) and replaced the CLO composition (p.19). Remaining pages use the existing visually equivalent assets.
 - Inserted the supplied 7-second 26FW teaser before the 26FW gallery. Web-optimized H.264/AAC MP4, 640×480, inline video controls, first-frame poster and no autoplay. Original proportions preserved.
 - Preserved caption-free responsive galleries; visually aligned parallel images at their vertical center.
+
+- Added the final 12-frame AI-assisted 26FW collection concept lookbook immediately after the teaser, followed by the Korean collection intent. The original physical garment development/photography gallery remains separate and unmodified. The new WebP retains the source 1272 × 1236 aspect ratio and has no per-image captions.
