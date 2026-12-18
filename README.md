@@ -34,3 +34,5 @@ GitHub Pages main / root. https://l3lannn.github.io/ . No public version labels 
 - Added the final 12-frame AI-assisted 26FW collection concept lookbook immediately after the teaser, followed by the Korean collection intent. The original physical garment development/photography gallery remains separate and unmodified. The new WebP retains the source 1272 × 1236 aspect ratio and has no per-image captions.
 
 - Added the AI-assisted Cyberpunk Comfort concept artwork ahead of the original garment work and a concise Korean concept summary; original proportions and caption-free gallery preserved.
+
+- Added the supplied Bag Making film before the original Bag Making photo gallery (21.87 seconds, web-optimized 960 × 540 H.264/AAC, original 16:9 proportions, poster, inline playback controls and no autoplay).
