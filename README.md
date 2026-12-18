@@ -10,10 +10,10 @@ Single-page editorial fashion portfolio (2025–2026). The layout uses a typogra
 - projects/26-1, 26-2, 25-2 — semester-specific content
 - projects/technical, branding — undated work, separated without guessing semester
 - projects/25-1 — reserved, not displayed until content is supplied
-- assets/portfolio/page-03.webp through page-21.webp — original PDF page exports; all 19 files confirmed present
+- assets/portfolio/page-03.webp through page-21.webp — original PDF page exports; additional revised PDF assets kept under semantic filenames
 
 ## Current content
-11 projects in original PDF index order. Dates are only shown where supplied; descriptions are short editorial summaries of the source. Tech Pack spelling standardized. No contact details from PDF published. Original PDF page layouts are preserved. Gallery images now use their intrinsic aspect ratios with responsive width, automatic height, and transparent, borderless containers.
+11 projects in the revised 23-page PDF index order. Dates are only shown where supplied; descriptions are short editorial summaries of the source. Tech Pack spelling standardized. No contact details from PDF published. Original PDF page layouts are preserved, with the revised PDF's new Flood runway montage, 26FW lookbook and corrected CLO model views. Gallery images now use their intrinsic aspect ratios with responsive width, automatic height, and transparent, borderless containers.
 
 ## Gallery layout rules
 - Default: no forced square frame, background fill, cropping, or stretching. Images scale to available width while preserving their original proportions.
@@ -25,3 +25,8 @@ Single-page editorial fashion portfolio (2025–2026). The layout uses a typogra
 GitHub Pages main / root. https://l3lannn.github.io/ . No public version labels or duplicate historical directories. Update README with every change; Git history retains previous states.
 
 - All gallery image captions (including FIG. numbers) are removed from project HTML and disabled globally in CSS. Images retain accessible alt text, natural proportions, and default vertical center alignment. Text embedded inside source images is unchanged.
+
+## 2026-12-18 update
+- Added the new Flood runway montage (revised PDF p.10), 26FW lookbook (p.13) and replaced the CLO composition (p.19). Remaining pages use the existing visually equivalent assets.
+- Inserted the supplied 7-second 26FW teaser before the 26FW gallery. Web-optimized H.264/AAC MP4, 640×480, inline video controls, first-frame poster and no autoplay. Original proportions preserved.
+- Preserved caption-free responsive galleries; visually aligned parallel images at their vertical center.
